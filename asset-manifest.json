@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Al-Knowledge-Representation/static/css/main.91fd6b86.css",
+    "main.js": "/Al-Knowledge-Representation/static/js/main.c37bc445.js",
+    "index.html": "/Al-Knowledge-Representation/index.html",
+    "main.91fd6b86.css.map": "/Al-Knowledge-Representation/static/css/main.91fd6b86.css.map",
+    "main.c37bc445.js.map": "/Al-Knowledge-Representation/static/js/main.c37bc445.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.91fd6b86.css",
+    "static/js/main.c37bc445.js"
+  ]
+}
